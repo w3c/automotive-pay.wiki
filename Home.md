@@ -1,3 +1,4 @@
 The mission of the Automotive Web Payments Task Force is to support streamlined and secure Web payments from connected vehicles.
 
 * [Charter](https://cdn.rawgit.com/w3c/automotive-pay/gh-pages/charter.html)
+* [public-automotive-pay@w3.org mailing list](https://lists.w3.org/Archives/Public/public-automotive-pay/)
