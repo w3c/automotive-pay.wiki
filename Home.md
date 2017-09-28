@@ -20,3 +20,4 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 # Resources
 
 * [Template for explainer](https://docs.google.com/document/d/1cJs7GkdQolqOHns9k6v1UjCUb_LqTFVjZM-kc3TbNGI/edit#heading=h.27qen9z79dwm)
+* Focus on flows
