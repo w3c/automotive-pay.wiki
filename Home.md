@@ -13,6 +13,10 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 * irc.w3.org #autopay
 * @@Meeting information to follow
 
+# Publishing policy
+
+* Please use this GitHub repository or w3.org for publishing materials as part of this group's work.
+
 # Resources
 
 * [Template for explainer](https://docs.google.com/document/d/1cJs7GkdQolqOHns9k6v1UjCUb_LqTFVjZM-kc3TbNGI/edit#heading=h.27qen9z79dwm)
