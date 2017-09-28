@@ -20,7 +20,4 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 # Resources
 
 * [Template for explainer](https://docs.google.com/document/d/1cJs7GkdQolqOHns9k6v1UjCUb_LqTFVjZM-kc3TbNGI/edit#heading=h.27qen9z79dwm)
-
-# Notes on use cases
-* Focus on flows
-* Where is the user experience in the use case (read: what browser capability is missing that is needed?)
+* [Use case considerations](https://github.com/w3c/automotive-pay/wiki/Agenda-20171005#considerations-when-writing-up-use-cases)
