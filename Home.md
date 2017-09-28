@@ -9,5 +9,6 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 
 # Meetings
 
-* The task force meets Thursdays from 9:00-9:45am ET
+* The task force meets Thursdays from 9:00-9:45am ET 
+* irc.w3.org #autopay
 * @@Meeting information to follow
