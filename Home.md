@@ -9,11 +9,7 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 
 ## Participants
 
-* Rodrigo Meirelles
-* Stiepan A. Kovac
-* Ted Guild
-* Ian Jacobs
-* Rudolf Streif
+* [List of participants](https://www.w3.org/2000/09/dbwg/details?group=101081)
 
 # Meetings
 
