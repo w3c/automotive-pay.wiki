@@ -7,6 +7,13 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 
 * Participants from the Automotive and Web Platform Business Group and the Web Commerce Interest Group are invited to participate.
 
+## Participants
+
+* Rodrigo Meirelles
+* Stiepan A. Kovac
+* Ted Guild
+* Ian Jacobs
+
 # Meetings
 
 * The task force meets Thursdays from 9:00-9:45am ET 
