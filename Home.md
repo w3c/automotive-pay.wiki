@@ -13,6 +13,7 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 * Stiepan A. Kovac
 * Ted Guild
 * Ian Jacobs
+* Rudolf Streif
 
 # Meetings
 
