@@ -9,7 +9,7 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 
 ## Participants
 
-* [List of participants](https://www.w3.org/2000/09/dbwg/details?group=101081)
+* [List of participants](https://www.w3.org/2000/09/dbwg/details?group=101081&public=1)
 
 # Meetings
 
