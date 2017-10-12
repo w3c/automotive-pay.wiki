@@ -17,6 +17,9 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 * irc.w3.org #autopay
 * [Meeting details](https://www.w3.org/2017/auto/payments.ics)
 
+## Minutes
+
+* [12 Oct](https://www.w3.org/2017/10/12-autopay-minutes.html), [5 Oct](https://www.w3.org/2017/10/05-autopay-minutes.html)
 # Publishing policy
 
 * Please use this GitHub repository or w3.org for publishing materials as part of this group's work.
