@@ -14,7 +14,7 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # The challenge
 
-* Identify secure and low-cost ways to automatically bring up the proper Web page in the user's browser.  Potential communications channels include local cellular networks, wifi networks, bluetooth, NFC, and QR codes. Depending on the market, specific approaches may be favored.
+* Identify secure and low-cost ways to automatically bring up the proper Web page in the user's browser.  Potential communications channels include cellular networks, local wifi networks, bluetooth, NFC, and QR codes. Depending on the market, specific approaches may be favored.
 
 # Assumptions
 
