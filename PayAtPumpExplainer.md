@@ -7,7 +7,7 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
   * Streamlined payment.
   * Fraud reduction.
   * Enhanced loyalty programs.
-* It can be costly to update fuel station (hardware) infrastructure. 
+* Costly fuel station hardware upgrades create obstacles to innovation.
 
 # Assumptions
 
