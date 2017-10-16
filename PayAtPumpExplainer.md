@@ -8,6 +8,10 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 * However, it is not common today to initiate payments at a fuel pump (gas or electricity) from a digital device (phone or the vehicle itself). One reason is the challenge of establishing secure communication between the station and the user's devices. Potential communications channels include local cellular networks, wifi networks, bluetooth, NFC, and QR codes. Depending on the market, specific approaches may be favored.
 * Furthermore, friction in the user experience (e.g., being required to download and install an app, or set up an account in advance, or enter payment information manually) may lead customers to fall back to non-digital payments.
 
+# Opportunity
+
+* 
+
 # Assumptions
 
 * The fuel delivery system can be activated remotely (by the owner).
