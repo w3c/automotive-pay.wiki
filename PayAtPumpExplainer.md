@@ -19,9 +19,9 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 * No previous relationship between customer and station owner is required (though, of course, one might exist).
 * No native mobile app is required. However, if the browser supports third party payment apps in the Payment Request API implementation, then native mobile apps may be used to make payments.
-* The user has a browser on a phone, car, or other mobile device that is connected to the Internet.
+* The user has internet connectivity.
   * While it is also valuable to explore use cases where the user does not have connectivity, the focus of this document is where users do have connectivity.
-* The browser supports Payment Request API.
+* The user has a browser (on phone, car, or other mobile device) that supports Payment Request API.
 * The station owner (or their service provider) provides a Web site where the user identifies services (e.g., by selecting a type of fuel from a particular pump, choosing to get a car wash, etc.) and make a payment.
 * Once the user has selected services and paid (via Payment Request API), the station owner can (remotely) active a pump or other service. The device is unattended.
 
