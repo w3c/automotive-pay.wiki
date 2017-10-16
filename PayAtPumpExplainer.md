@@ -14,12 +14,17 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # Assumptions
 
+* No previous relationship with the station owner is required, and no native mobile app is required.
 * The user has a browser on a phone, car, or other mobile device that is connected to the Internet.
   * While it is also valuable to explore use cases where the user does not have connectivity, the focus of this document is where users do have connectivity.
 * The browser supports Payment Request API.
-* The station owner (or their service provider) provides a Web site where the user can identify services (e.g., gas from a particular pump, a car wash, etc.) and make a payment.
+* The station owner (or their service provider) provides a Web site where the user identifies services (e.g., by selecting a type of fuel from a particular pump, choosing to get a car wash, etc.) and make a payment.
 * Once the user has selected services and paid (via Payment Request API), the station owner can (remotely) active a pump or other service. The device is unattended.
-* This use case description does not address receipts; this use case assumes those are managed as they are today.
+
+## Not addresses by this use case
+* Receipts; this use case assumes those are managed as they are today.
+* Payments in advance; this probably could be addressed with a different flow description but similar communications approaches.
+* Loyalty programs; this use case assumes that the user does not have to have an account to purchase fuel. However, the flow would be very similar if the user does have an account an logs in prior to the purchase.
 
 # The challenge
 
