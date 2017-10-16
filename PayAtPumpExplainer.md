@@ -7,4 +7,16 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
   * Streamlined payment.
   * Fraud reduction.
   * Enhanced loyalty programs.
-* If the consumer is required to download an app an create an account in order to purchase fuel, that friction may be to significant for only a small improvement in the user experience of making a payment.
+* It can be costly to update fuel station (hardware) infrastructure. 
+
+# Assumptions
+
+* The fuel delivery system can be activated remotely (by the owner).
+* The user has a browser on a phone, car, or other mobile device that is connected to the Internet.
+* The browser supports Payment Request API.
+* A variety of mechanisms may be used to make it easy for the user to be presented with a Web page with capabilities enabling the user to purchase fuel. These might include:
+  * NFC
+  * Bluetooth
+  * QR codes
+  
+
