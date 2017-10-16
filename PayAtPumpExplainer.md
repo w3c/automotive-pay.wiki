@@ -18,7 +18,8 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # Assumptions
 
-* No previous relationship with the station owner is required, and no native mobile app is required. However, if the browser supports third party payment apps in the Payment Request API implementation, then native mobile apps may be used to make payments.
+* No previous relationship with the station owner is required.
+* No native mobile app is required. However, if the browser supports third party payment apps in the Payment Request API implementation, then native mobile apps may be used to make payments.
 * The user has a browser on a phone, car, or other mobile device that is connected to the Internet.
   * While it is also valuable to explore use cases where the user does not have connectivity, the focus of this document is where users do have connectivity.
 * The browser supports Payment Request API.
