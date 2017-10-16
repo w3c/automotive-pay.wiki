@@ -5,6 +5,7 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 * According to a [2016 NACS report](http://www.nacsonline.com/YourBusiness/FuelsCenter/Documents/2016/2016-Retail-Fuels-Report.pdf) the primary reasons (by far) that people choose to purchase fuel from a service station are price and location. Loyalty programs are also important to some consumers.
 * While key factors that affect fuel price (such as production costs and faxes) are beyond the scope of W3C's activities, mobile digital devices offer opportunities to lower other costs by fostering payment method innovation and reducing fraud. Digital devices can also make it possible for vendors to offer enhanced loyalty programs. 
 * However, it is not common today to initiate payments at a fuel pump (gas or electricity) from a digital device (phone or the vehicle itself). One reason is the challenge of establishing secure communication between the station and the user's devices.
+* Fraud is a problem at service stations; the expense of installing chip readers has slowed the deployment of more secure card payments.
 * Furthermore, friction in the user experience (e.g., being required to download and install an app, or set up an account in advance, or enter payment information manually) may lead customers to fall back to non-digital payments.
 
 # Opportunity
