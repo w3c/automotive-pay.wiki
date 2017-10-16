@@ -2,7 +2,7 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # Problem Statement
 
-* It is not possible today to initiate payments at a fuel pump (gas or electricity) from a digital device (phone or the vehicle itself). As a result there are obstacles to:
+* It is not common today to initiate payments at a fuel pump (gas or electricity) from a digital device (phone or the vehicle itself). As a result there are obstacles to:
   * Payment method innovation.
   * Streamlined payment.
   * Fraud reduction.
