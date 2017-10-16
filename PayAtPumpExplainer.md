@@ -2,11 +2,9 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # Problem Statement
 
-* It is not common today to initiate payments at a fuel pump (gas or electricity) from a digital device (phone or the vehicle itself). As a result there are obstacles to:
-  * Payment method innovation.
-  * Streamlined payment.
-  * Fraud reduction.
-  * Enhanced loyalty programs.
+* According to a [2016 NACS report](http://www.nacsonline.com/YourBusiness/FuelsCenter/Documents/2016/2016-Retail-Fuels-Report.pdf) the primary reasons people choose to purchase fuel from a service station are price and location. Loyalty programs are also important to some consumers.
+* Digital devices offer opportunities to foster payment method innovation, reduce fraud, and offer enhanced loyalty programs. However, it is not common today to initiate payments at a fuel pump (gas or electricity) from a digital device (phone or the vehicle itself).
+* 
 * Costly fuel station hardware upgrades create obstacles to innovation.
 
 # Assumptions
