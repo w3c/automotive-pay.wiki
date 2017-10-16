@@ -38,4 +38,4 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # Security questions
 
-* How to ensure that user interacts with only valid URLs?
+* How to ensure that user interacts with only authorized devices?
