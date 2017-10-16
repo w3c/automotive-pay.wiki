@@ -34,4 +34,8 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 # Flow Diagrams
 
 * [Bluetooth Low Energy (BLE)](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/ble.pml). Created with [physical Web](https://google.github.io/physical-web/) API in mind.
-  * Security question: Ensuring advertised URL is correct. 
+* QR Code
+
+# Security questions
+
+* How to ensure that user interacts with only valid URLs?
