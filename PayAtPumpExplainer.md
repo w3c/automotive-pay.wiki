@@ -10,14 +10,20 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # Opportunity
 
-* 
+* Leverage the ubiquitous Web platform (including Payment Request API) to lower the cost of distributing software and streamline payments.
 
 # Assumptions
 
-* The fuel delivery system can be activated remotely (by the owner).
 * The user has a browser on a phone, car, or other mobile device that is connected to the Internet.
+  * While it is also valuable to explore use cases where the user does not have connectivity, the focus of this document is where users do have connectivity.
 * The browser supports Payment Request API.
-* A variety of mechanisms may be used to make it easy for the user to be presented with a Web page with capabilities enabling the user to purchase fuel. These might include:
+* The station owner (or their service provider) provides a Web site where the user can identify services (e.g., gas from a particular pump, a car wash, etc.) and make a payment.
+* Once the user has selected services and paid (via Payment Request API), the station owner can (remotely) active a pump or other service.
+* This use case description does not address receipts; this use case assumes those are managed as they are today.
+
+# The challenge
+
+* Identify secure and low-cost ways to automatically bring up the proper Web page in the user's browser. A variety of mechanisms may be used to make it easy for the user to be presented with a Web page with capabilities enabling the user to purchase fuel. These might include:
   * NFC
   * Bluetooth
   * QR codes
