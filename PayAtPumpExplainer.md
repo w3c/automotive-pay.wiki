@@ -23,9 +23,5 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # The challenge
 
-* Identify secure and low-cost ways to automatically bring up the proper Web page in the user's browser. A variety of mechanisms may be used to make it easy for the user to be presented with a Web page with capabilities enabling the user to purchase fuel. These might include:
-  * NFC
-  * Bluetooth
-  * QR codes
-  
+* Identify secure and low-cost ways to automatically bring up the proper Web page in the user's browser. A variety of mechanisms may be used, their popularity varying by region.
 
