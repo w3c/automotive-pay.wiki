@@ -32,4 +32,7 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 * Payment for convenience store items at the same time as fuel purchase; that too might be addressable.
 
 # BLE Flow
-
+<p>
+<img alt="Test" width="100%" src=
+          "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src="https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/ble.pml">
+</p>
