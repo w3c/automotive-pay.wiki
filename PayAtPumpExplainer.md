@@ -31,8 +31,6 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 * Loyalty programs; this use case assumes that the user does not have to have an account to purchase fuel. However, the flow would be very similar if the user does have an account an logs in prior to the purchase.
 * Payment for convenience store items at the same time as fuel purchase; that too might be addressable.
 
-# BLE Flow
-<p>
-<img alt="Test" width="100%" src=
-          "http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src="https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/ble.pml">
-</p>
+# Flows
+
+* [BLE flow](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/ble.pml)
