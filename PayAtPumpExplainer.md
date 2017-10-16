@@ -12,6 +12,10 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 * Leverage the ubiquitous Web platform (including Payment Request API) to lower the cost of distributing software to collect payment at fuel stations, and streamlining payment for customers.
 
+# The challenge
+
+* Identify secure and low-cost ways to automatically bring up the proper Web page in the user's browser. A variety of mechanisms may be used, their popularity varying by region.
+
 # Assumptions
 
 * No previous relationship with the station owner is required, and no native mobile app is required.
@@ -21,12 +25,9 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 * The station owner (or their service provider) provides a Web site where the user identifies services (e.g., by selecting a type of fuel from a particular pump, choosing to get a car wash, etc.) and make a payment.
 * Once the user has selected services and paid (via Payment Request API), the station owner can (remotely) active a pump or other service. The device is unattended.
 
-## Not addresses by this use case
+## Not addressed by this use case
 * Receipts; this use case assumes those are managed as they are today.
 * Payments in advance; this probably could be addressed with a different flow description but similar communications approaches.
 * Loyalty programs; this use case assumes that the user does not have to have an account to purchase fuel. However, the flow would be very similar if the user does have an account an logs in prior to the purchase.
 
-# The challenge
-
-* Identify secure and low-cost ways to automatically bring up the proper Web page in the user's browser. A variety of mechanisms may be used, their popularity varying by region.
 
