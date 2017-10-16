@@ -18,7 +18,7 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
   * While it is also valuable to explore use cases where the user does not have connectivity, the focus of this document is where users do have connectivity.
 * The browser supports Payment Request API.
 * The station owner (or their service provider) provides a Web site where the user can identify services (e.g., gas from a particular pump, a car wash, etc.) and make a payment.
-* Once the user has selected services and paid (via Payment Request API), the station owner can (remotely) active a pump or other service.
+* Once the user has selected services and paid (via Payment Request API), the station owner can (remotely) active a pump or other service. The device is unattended.
 * This use case description does not address receipts; this use case assumes those are managed as they are today.
 
 # The challenge
