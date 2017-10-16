@@ -9,7 +9,7 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # Opportunity
 
-* Leverage the ubiquitous Web platform (including Payment Request API) to lower the cost of distributing software to collect payment at fuel stations, and streamlining payment for customers.
+* Leverage the ubiquitous Web platform (including Payment Request API) to lower the cost of distributing software to collect payment at fuel stations, and streamlining secure payment for customers.
 
 # Challenge
 
