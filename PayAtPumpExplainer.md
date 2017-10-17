@@ -41,6 +41,6 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 # Fraud Mitigation 
 
 * The user device initiation scenario (based on user location) avoids local device integrity issues.
-* In either flow, geolocation in conjunction with service databases (e.g., "there is no service station with that origin in your neighborhood") can be used in risk assessment.
+* In either flow, geolocation in conjunction with service databases (e.g., "there is no service station with that origin in your neighborhood") can be used in risk assessment. Cross-checking local device information with service databases might take place at different times (e.g., the mobile device only displays broadcast URLs that are known in a database, or the browser or third party payment app validate once displayed, or both).
 * Browsers may contribute to fraud mitigation through verification of URLs.
 * If the browser is aware that this is a payment in a physical location, it may invoke additional relevant security measures. The browser might be aware through OS features or by asking the user.
