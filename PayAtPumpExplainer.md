@@ -42,5 +42,4 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 * The user device initiation scenario (based on user location) avoids local device integrity issues.
 * In either flow, geolocation in conjunction with service databases (e.g., "there is no service station with that origin in your neighborhood") can be used in risk assessment.
-* In the local device initiation scenario, the browser can operate in a mode where it knows this is a payment in a physical location. Or, if the browser is uncertain, it can prompt the user to confirm. Awareness of payment in physical location may be the prompt for additional security measures (e.g., requesting geolocation). 
 * Browsers may contribute to fraud mitigation through verification of URLs
