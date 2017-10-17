@@ -35,7 +35,11 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 # Flow Diagrams
 
 * [User Device Initiation based on Location](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/geolocation.pml).
-  * One benefit of this approach is that local device integrity is not an issue.
 * [Local Service Station Device Initiation](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/ble.pml). 
-  * Security question: How to ensure authenticity of local devices broadcasting URLs.
   * Note: Bluetooth version has [physical Web](https://google.github.io/physical-web/) API in mind.
+
+# Fraud Mitigation 
+
+* The user device initiation (based on location) approach avoids local device integrity issues.
+* In either flow, geolocation in conjunction with service databases (e.g., "there is no service station with origin O in your neighborhood) can be used in risk assessment.
+* Browsers may contribute to fraud mitigation through verification of URLs via HTTPS
