@@ -42,4 +42,4 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 * The user device initiation scenario (based on user location) avoids local device integrity issues.
 * In either flow, geolocation in conjunction with service databases (e.g., "there is no service station with that origin in your neighborhood") can be used in risk assessment.
-* Browsers may contribute to fraud mitigation through verification of URLs via HTTPS
+* Browsers may contribute to fraud mitigation through verification of URLs
