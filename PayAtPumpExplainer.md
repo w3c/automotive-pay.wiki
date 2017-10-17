@@ -34,8 +34,8 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # Flow Diagrams
 
-* [Device location-based initiation](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/geolocation.pml)
-* [Service station device-based initiation](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/ble.pml). Created with [physical Web](https://google.github.io/physical-web/) API in mind.
+* [User Device Initiation based on Location](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/geolocation.pml)
+* [Local Service Station Device Initiation](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/ble.pml). Created with [physical Web](https://google.github.io/physical-web/) API in mind.
 
 # Security questions
 
