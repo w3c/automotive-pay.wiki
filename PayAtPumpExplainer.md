@@ -29,9 +29,9 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 * The station owner (or their service provider) provides a Web site where the user chooses services (e.g., by selecting a type of fuel from a particular pump, choosing to get a car wash, etc.) and makes a payment. The Web site can be hosted anywhere.
 * Once the user has selected services and paid (via Payment Request API), the station owner can (remotely) active a pump or other service. The device may be unattended.
 
-## Not addressed by this use case
+# Not addressed by this use case
 * Receipts; this use case assumes those are managed as they are today.
-* Payments in advance; this probably could be addressed with a different flow description but similar communications approaches.
+* Payments in advance; this probably could be addressed with a different flow description but similar communications approaches. 
 * Loyalty programs; this use case assumes that the user does not have to have an account to purchase fuel. However, the flow would be very similar if the user does have an account an logs in prior to the purchase.
 * Payment for convenience store items at the same time as fuel purchase; that too might be addressable.
 
