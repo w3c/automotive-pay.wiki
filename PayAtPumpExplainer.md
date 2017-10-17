@@ -34,8 +34,8 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 
 # Flow Diagrams
 
-* [Initiation based onUser Device Location](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/geolocation.pml).
-* [Initiation based on Local Device Data](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/ble.pml). 
+* [Initiation based on user device location](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/geolocation.pml).
+* [Initiation based on local device data](http://www.plantuml.com/plantuml/proxy?fmt=svg&amp;src=https://raw.githubusercontent.com/w3c/automotive-pay/gh-pages/flows/ble.pml). 
   * Note: Bluetooth version has [physical Web](https://google.github.io/physical-web/) API in mind.
 
 # Fraud Mitigation 
