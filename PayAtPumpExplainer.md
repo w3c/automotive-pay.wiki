@@ -20,6 +20,7 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 # Assumptions
 
 * No previous relationship between customer and station owner is required (though, of course, one might exist).
+* No previous relationship between merchant and app provider is required (though, of course, one might exist).
 * No native mobile app is required. However, if the browser supports third party payment apps in the Payment Request API implementation, then native mobile apps may be used to make payments.
 
 # Requirements / Prerequisites
