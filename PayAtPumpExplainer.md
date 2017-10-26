@@ -52,5 +52,9 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 * Strong authentication should help reduce fraud and also help with conformance to regulatory requirements (e.g., related to customer age).
 * OEMs may have partnerships with some merchants, and can increase security through a merchant onboarding process. In this case, OEMs will also want to account for situations where users wish to get fuel from merchants that are not yet OEM partners.
 
+# Potentially related use cases
+* Parking 
+* Drive-through restaurants
+
 # Previous discussion
 * See [early discussion](https://www.w3.org/Payments/IG/wiki/Automotive/UseCase_PayAtPump)
