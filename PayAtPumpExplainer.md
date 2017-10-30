@@ -12,6 +12,8 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 # Opportunity
 
 * Leverage the ubiquitous Web platform (including Payment Request API) to lower the cost of distributing software to collect payment at fuel stations, and streamlining secure payment for customers.
+* The ability to provide faster service and reduce forecourt congestion. Basically it eliminates the queue in the shop/kiosk by proving a “Till” in every vehicle/customers pocket. Pay at pump by mobile phone increases throughput by as much as 12% in recent studies (more on highly congested sites with high number of MP users). This is conservative because only a fraction of people uses the MP application currently. So a massive benefit for the motorist is faster service and the Retailer gets higher throughput. 
+* Opportunity to simplify forecourt through elimination of OPTs
 
 # Challenge
 
