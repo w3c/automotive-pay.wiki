@@ -53,6 +53,7 @@ Status: Draft; using [explainer template](https://docs.google.com/document/d/1cJ
 * If the browser is aware that this is a payment in a physical location, it may invoke additional relevant security measures. The browser might be aware through OS features or by asking the user. It may not be useful to add a parameter to Payment Request API for this purpose due to unreliability in case of fraud.
 * Strong authentication should help reduce fraud and also help with conformance to regulatory requirements (e.g., related to customer age).
 * OEMs may have partnerships with some merchants, and can increase security through a merchant onboarding process. In this case, OEMs will also want to account for situations where users wish to get fuel from merchants that are not yet OEM partners.
+* Should URLs be opaque or dynamic for fraud reduction?
 
 # Potentially related use cases
 * Parking 
