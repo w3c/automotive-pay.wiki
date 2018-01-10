@@ -13,9 +13,9 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 
 # Meetings
 
-NEXT CALL: 11 January 2018 (see [announcement](https://lists.w3.org/Archives/Public/public-automotive-pay/2018Jan/0000.html))
+NEXT CALL: Not yet scheduled
 
-* The task force meets Thursdays from 9:00-9:45am ET 
+* The task force typically meets Thursdays from 9:00-9:45am ET 
 * irc.w3.org #autopay
 * [Meeting details](https://www.w3.org/2017/auto/payments.ics)
 
