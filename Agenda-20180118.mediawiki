@@ -1,0 +1,16 @@
+Agenda:
+
+* W3C Automotive Activity overview 
+* Discuss Q1 2018 Goals:
+** Solicit real world experiences from participants
+** Increase participation and awareness
+** Complete Pay at Pump use case
+** Perform mock implementation excercise
+** Assess User Experience and Workflow
+** Conclude Gap Analysis, emphasis on improving UX and Flow
+
+Candidate topics for subsequent teleconferences
+* Presentations on existing solutions
+* Fleet management data needs
+* Neutral Vehicle - presentation 6 February on Auto WG call
+* US DOT / DOE EV charging security workshop take away
