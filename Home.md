@@ -19,6 +19,9 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 
 ## Minutes
 
+* [18 Jan 2018](https://www.w3.org/2018/01/18-autopay-minutes.html)
+
+### 2017
 * [9 Nov](https://www.w3.org/2017/11/09-wpay-minutes.html#item02), [26 Oct](http://www.w3.org/2017/10/26-autopay-minutes.html), [19 Oct](http://www.w3.org/2017/10/19-autopay-minutes.html), [12 Oct](https://www.w3.org/2017/10/12-autopay-minutes.html), [5 Oct](https://www.w3.org/2017/10/05-autopay-minutes.html)
 # Publishing policy
 
