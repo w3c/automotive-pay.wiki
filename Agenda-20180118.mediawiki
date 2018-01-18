@@ -1,6 +1,6 @@
 Agenda:
 
-* [W3C Automotive Activity overview](https://www.w3.org/2017/Talks/tg-auto/)
+* [https://www.w3.org/2017/Talks/tg-auto/ W3C Automotive Activity overview]
 * Discuss Q1 2018 Goals:
 ** Solicit real world experiences from participants
 ** Increase participation and awareness
