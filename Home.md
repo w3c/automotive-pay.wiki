@@ -1,3 +1,5 @@
+STATUS: This task force is dormant, although we can resume discussions if there is renewed interest in the topic. Please contact Ted Guild <ted@w3.org> if you are interested in this topic. 
+
 The mission of the Automotive Web Payments Task Force is to support streamlined and secure Web payments from connected vehicles.
 
 * [Charter](https://rawgit.com/w3c/automotive-pay/gh-pages/charter.html)
