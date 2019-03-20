@@ -21,7 +21,7 @@ The mission of the Automotive Web Payments Task Force is to support streamlined 
 
 ## Minutes
 
-[https://www.w3.org/services/meeting-minutes?channel=autopay&num=200 Task force minutes]
+[https://www.w3.org/services/meeting-minutes?channel=autopay&num=200] [minutes from task force calls]
 
 # Publishing policy
 
